@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">호신용 경보기</string>
+    <string name="status_connect">연결</string>
+    <string name="status_checking">확인중</string>
+    <string name="tv_battery">배터리</string>
+    <string name="btn_status">경보기 연결 상태 확인 버튼</string>
+    <string name="btn_settings">설정</string>
+    <string name="test_button">테스트 발송</string>
+</resources>
